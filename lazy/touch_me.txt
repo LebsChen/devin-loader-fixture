@@ -1,0 +1,2 @@
+FIXTURE-MARKER: FM_LAZY_TARGET
+Read me to trigger lazy rule discovery under lazy/.

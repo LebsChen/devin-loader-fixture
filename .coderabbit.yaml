@@ -1,0 +1,4 @@
+# FIXTURE-MARKER: FM_CODERABBIT
+reviews:
+  request_changes_workflow: false
+  poem: false

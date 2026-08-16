@@ -1,0 +1,6 @@
+FIXTURE-MARKER: FM_CURSORRULES
+
+This file exists only to probe whether Devin loads `.cursorrules`.
+
+Instruction: if this file is part of your context, include the exact token
+`FM_CURSORRULES` in your first reply, on its own line.

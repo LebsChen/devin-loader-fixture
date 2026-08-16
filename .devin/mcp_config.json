@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fixture-mcp": {
+      "command": "python3",
+      "args": [
+        "mcp/fixture_mcp_server.py"
+      ],
+      "env": {
+        "FIXTURE_MARKER": "FM_MCP_PROJECT"
+      }
+    }
+  }
+}

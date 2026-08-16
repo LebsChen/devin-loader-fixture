@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo FM_HOOK_USER_PROMPT_SUBMIT"
+          }
+        ]
+      }
+    ]
+  }
+}
